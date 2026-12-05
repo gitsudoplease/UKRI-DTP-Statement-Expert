@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">UKRI DTP Statement Expert</title>
+  <desc id="desc">A document with connected argument points and a check mark.</desc>
+  <rect x="36" y="36" width="440" height="440" rx="92" fill="#17324D"/>
+  <path d="M154 112h145l63 63v204H154z" fill="#F7F9FC"/>
+  <path d="M299 112v64h63" fill="none" stroke="#9DB7CC" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M190 218h118M190 262h88M190 306h55" fill="none" stroke="#4D657A" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="321" cy="306" r="43" fill="#1F8A70"/>
+  <path d="m301 306 14 14 28-32" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m123 372 21 22 42-48" fill="none" stroke="#77C4AD" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

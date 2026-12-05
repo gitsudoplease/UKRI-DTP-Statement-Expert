@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "muslim.muhammadaziz@gmail.com",
+    "name": "Muhammad Aziz Muslim"
+  },
+  "description": "Draft, tailor and critically refine evidence-led personal statements for UKRI Doctoral Training Partnership applications using the applicant\u2019s documented background and the exact selected PhD project.",
+  "keywords": [
+    "UKRI",
+    "DTP",
+    "personal statement",
+    "doctoral training",
+    "academic writing"
+  ],
+  "name": "ukri-dtp-statement-expert",
+  "version": "1.0.0"
+}
